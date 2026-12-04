@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-04",
   "priceSource": "Official API pricing pages + cache multipliers from provider docs",
   "models": [
     {
@@ -244,15 +244,15 @@
       "id": "deepseek-v4-pro",
       "provider": "DeepSeek",
       "name": "DeepSeek V4 Pro",
-      "inputPricePer1M": 0.888188,
-      "outputPricePer1M": 1.5086,
+      "inputPricePer1M": 0.74712,
+      "outputPricePer1M": 1.5005,
       "contextWindow": 1000000,
       "tokenizerType": "estimate",
       "tokenizerModel": null,
       "bestFor": "DeepSeek's most capable model",
       "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-      "priceUpdatedAt": "2026-12-02",
-      "cachedInputPricePer1M": 0.2
+      "priceUpdatedAt": "2026-12-04",
+      "cachedInputPricePer1M": 0.21
     },
     {
       "id": "claude-opus-4-8",
